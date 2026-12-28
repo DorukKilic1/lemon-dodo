@@ -126,7 +126,7 @@
 9. I sent the file to Canva and started remaking it.
 10. After lots of effort the booklet was finished.
 
-https://drive.google.com/file/d/1Vk39-Cr6LuvBrV1qoVth5nVsx9WXPm2J/view?usp=sharing 
+https://github.com/DorukKilic1/lemon-dodo/blob/main/files/Lemon%20DoDo%20HandBook.pdf 
 
 ***PDF File of The Handbook For DoDo.***
 
