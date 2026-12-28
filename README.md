@@ -61,6 +61,10 @@
 
 ***Printing The Prototype.***
 
+<img src="images/IMG_2599.jpg" alt="Can Helping Me" width="300" height="224">
+
+***Can Helping Me.***
+
 3. After printing I checked if the motor could fit inside its hole and if the holes could fit the screws.
 4. The connector piece fit perfectly but it was too short and also the motor hole was too small for the motor.
 5. I threw away the broken print.
