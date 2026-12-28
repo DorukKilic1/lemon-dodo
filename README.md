@@ -1,0 +1,153 @@
+# Lemon DoDo
+
+## Day 1:
+
+1. I have just officially finished the lemon fish robot and I wanted to create my own personal lemon robot. I got permission from the teacher and started brainstorming.
+2. I wanted the lemon bot to be based on the legendary ancient animal that’s called “DoDo Bird” instead of the usual and boring fish.
+3. I searched for a reference picture. It had to be basic and made by lines or else it would take a lot longer for me to modify.
+4. After a long search I decided on using this picture and now I need to recreate the picture based on the image in my mind.
+
+<img src="images/Screenshot_2026-02-03_at_23.18.19.jpg" alt="The Reference Picture" width="300" height="224">
+
+***The Reference Picture.***
+
+## Day 2:
+
+1. I opened up a new document on Onshape and created a new sketch on the top plane.
+2. I added the image on that sketch and renamed it “DoDo Image”. I did it this way in order to see the image clearly even if I wasn’t on the same sketch and also to make it unaffected from everything else. 
+3. I created a new sketch called “Leg” on the same plane and tried to use the line tool on top of the drawing’s lines but after finishing that the design didn’t have any angled lines making the design look bad. 
+4. After deleting that design I tried recreating the image with using the spline tool but that also came out futile because a spline needs to end on itself or else it disappears meaning it gets deleted. I deleted this design too.
+5. Then I used the 3 point arc tool with the line tool mixed with a little amount of sketch fillets making it look a lot better. Also this time instead of using the image’s lines for accuracy to the image I closed the image and sketched from my memory making it look a lot less uncanny. I learnt that being accurate to the image made it look uncanny because I wanted to make the base straight instead of angled so it could stay upright. This was a big improvement but the design still didn’t meet my expectations so I’m going to try again the next day.
+
+<img src="images/Screenshot_2026-02-04_at_19.09.21.jpg" alt="The Leg Sketch’s Prototype" width="300" height="224">
+
+***The Leg Sketch’s Prototype.***
+
+## Day 3:
+
+1. I perfected the leg sketch with repositioning the feet dots and then duplicated it for the second feet part.
+2. I opened a new sketch and started sketching the wings but this time I had experience so I did it easier. I used the spline tool and slowly went over the image. I learnt that going over the image didn’t work as good as I thought it would so I repositioned the points of the spline based on the output I get after extruding it. I did this until the design met my expectations and then duplicated the wing to have another one. 
+3. For the torso I did the same method but I had to change a lot of points because I used more of them. The reason why I used more is that if you have more dots changing 1 dot affects less. After that I extruded it and finished the sketch.
+4. I repositioned all the sketches on the top plane since that’s where I designed all of them and now I just have to make a plan on how to modify this sketch until it looks like lemon. 
+5. I realized that I needed to add holes and connection parts so after the design is printed the parts can be combined. For perfection I need to measure a lot of stuff like motors, screws, screw ends etcetera. Since I can’t continue this from home I need to continue it at the IdeaLab.
+
+<img src="images/Screenshot_2026-02-07_at_18.17.10.jpg" alt="The Prototype of The Design" width="300" height="224">
+
+***The Prototype of The Design.***
+
+[***The File for The Prototype Design***](files/Part_Studio_1.3mf)
+
+***The File for The Prototype Design***
+
+## Day 4:
+
+1. I opened the design again, used the transform tool to rotate and reposition in order for the whole design to fit in the plane.
+2. I measured the holes in a finished lemon and it came out 3mm while the screws were 2.5mm.
+3. I modified the designs and added screw holes to them while making sure that their duplicates were identical after. In order to do this I edited each part individually, deleted their duplicate, added the required 3mm holes to the one left and remade the deleted sketch by duplicating the new version of it.
+4. I did this for all of the sketches and documented my progress.
+
+<img src="images/Screenshot_2026-02-12_at_16.44.49.jpg" alt="Design With Added Screw Holes" width="300" height="224">
+
+***Design With Added Screw Holes.***
+
+1. I realized I had to sketch some drawings in real life to figure out how to connect the parts since the design I created doesn’t have straight lines like lemon. I shall start sketching tomorrow.
+
+## Day 5:
+
+1. I made plans on how the parts will connect and the motor too. The wings will move and the parts will connect by the same way how the lemon connects. I designed a connector piece and printed it.
+2. I also modified the design fusing the leg and the body sketch together in order for the robot to look better and stand on its legs.
+
+<img src="images/IMG_2598.jpg" alt="Printing The Prototype" width="300" height="224">
+
+***Printing The Prototype.***
+
+3. After printing I checked if the motor could fit inside its hole and if the holes could fit the screws.
+4. The connector piece fit perfectly but it was too short and also the motor hole was too small for the motor.
+5. I threw away the broken print.
+6. Also I didn’t have any issues with printing on xTool P3 thanks to the fact that the machine was fixed. I cleaned up the machine before leaving for others and left.
+
+
+<img src="images/IMG_2602.jpg" alt="The Prototype Print" width="300" height="224">
+
+***The Prototype Print.***
+
+## Day 6:
+
+1. I changed the dimensions from the design on Onshape. I checked everything and fixed them. I exported and sent the file to the 3D mail.
+2. After downloading the file and uploading it on xTool's app I realized that either the xTool app or the export from Onshape had a problem. The file on the app and on Onshape were very different meaning one of them changed the file while importing or exporting.
+3. I tried to fix the file from xTool’s app but I was inexperienced at its usage and didn't know how the app worked clearly.
+4. I did my best and printed it but the print had several problems like:
+  -The motor hole not fitting.
+  -The connector parts not fitting.
+  -The parts being enlarged.
+5. I realized that I had to edit it better on Onshape so even if the SVG file’s dimensions are changed it would work.
+
+<img src="images/IMG_2612.jpg" alt="The Second Prototype Print" width="300" height="224">
+
+***The Second Prototype Print.***
+
+## Day 7:
+
+1.  This time I realized that instead of redesigning on Onshape I could redesign it on the xTool app and it would work. Redesigning on the app is smarter because even if I fix everything on Onshape it’s going to get changed when I export it.
+2.  Before starting the redesigning process I opened a tutorial video on how the xTool app operates to be able to design faster.
+3.  I sent the file to the xTool app once again and started fixing the dimensions.
+4.  I fixed the length of the connector parts and the size of the hole for the motor.
+5.  After that I saved the file to the desktop which I later sent back to my own computer.
+6. I printed it and the result came out perfect. I collected all the parts from the material and cleaned the machine for others to use cleanly later.
+7. I took pictures of all the parts individually.
+8. Finally I started assembling it and took pictures of all the steps of it.
+9. These pictures will be used in the handbook I will create soon.
+10. The parts fit perfectly including the motor and the wings were working.
+11. After assembling the robot I took a finished picture of it.
+
+<img src="images/FinalDoDo3.jpg" alt="The Finished DoDo" width="300" height="224">
+
+***The Finished DoDo.***
+
+## Day 8:
+
+1. I opened the file back on the xTool app.
+2. I deleted some unrequired circles that I added before thinking I had to use them.
+3. I also reshaped the motor hole for better fitting.
+4. Once again I printed the file, saved it, sent it back to my computer and cleaned the machine after use.
+5. I collected the parts carefully and documented.
+6. After that to create a handbook for Lemon DoDo I scanned each page of the old handbook one by one.
+7. I sent the scanned file to Canva and started editing.
+
+<img src="images/DoDoLemon.jpg" alt="The ReDesigned DoDo" width="300" height="224">
+
+[***The ReDesigned DoDo.***](files/DoDoLemon.svg)
+
+8. Scanned the pages of the old lemon handbook.
+9. I sent the file to Canva and started remaking it.
+10. After lots of effort the booklet was finished.
+
+https://drive.google.com/file/d/1Vk39-Cr6LuvBrV1qoVth5nVsx9WXPm2J/view?usp=sharing 
+
+***PDF File of The Handbook For DoDo.***
+
+I had a lot of fun during the creation of this project.
+
+
+***The skills I gained with this project:***
+
+- Usage of Canva For Designing PDF documents.
+- How to Convert a 2D File to 3D.
+- What Kerf (parts fitting each other) is.
+- How to Design With The Consideration of Kerf.
+- What Pico 2040 is.
+- How Pico 2040 Works.
+- What SG90 Micro Motor is.
+- How SG90 Micro Motor Works.
+- How to Code For Pico.
+
+***The skills I improved with this project:***
+
+- Usage of xTool P3 Laser Printer.
+- Usage of xTool P3 App.
+- Designing 3D on Onshape.
+- Designing 2D on Onshape.
+- Cleaning the xTool P3 Laser Printer.
+- Usage of the Blender App.
+- Usage of the Inkscape App.
+- Documenting on GitHub.
